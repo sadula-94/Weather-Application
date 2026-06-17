@@ -1,6 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 using Serilog;
+using Swashbuckle.AspNetCore.SwaggerUI;
 using WeatherApp.Api.Api;
 using WeatherApp.Api.Configuration;
 using WeatherApp.Api.Data;
@@ -75,10 +76,21 @@ try
     if (app.Environment.IsDevelopment())
     {
         app.MapOpenApi();
+
+        // Scalar UI  →  http://localhost:{port}/scalar/v1
         app.MapScalarApiReference(options =>
         {
             options.Title = "Weather API";
             options.Theme = ScalarTheme.Default;
+        });
+
+        // Swagger UI  →  http://localhost:{port}/swagger
+        app.UseSwaggerUI(options =>
+        {
+            options.SwaggerEndpoint("/openapi/v1.json", "Weather API v1");
+            options.RoutePrefix = "swagger";
+            options.DocumentTitle = "Weather API – Swagger UI";
+            options.EnableTryItOutByDefault();
         });
     }
 
