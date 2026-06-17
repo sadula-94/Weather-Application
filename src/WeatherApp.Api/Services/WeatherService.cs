@@ -33,6 +33,7 @@ public sealed class WeatherService : IWeatherService
         _logger = logger;
     }
 
+    /// <inheritdoc/>
     public async Task<CurrentWeatherDto> GetCurrentWeatherAsync(string city, CancellationToken cancellationToken = default)
     {
         _logger.LogInformation("Fetching current weather for city: {City}", city);
@@ -100,6 +101,7 @@ public sealed class WeatherService : IWeatherService
         );
     }
 
+    /// <inheritdoc/>
     public async Task<ForecastDto> GetForecastAsync(string city, int days = 5, CancellationToken cancellationToken = default)
     {
         _logger.LogInformation("Fetching {Days}-day forecast for city: {City}", days, city);
@@ -141,6 +143,7 @@ public sealed class WeatherService : IWeatherService
         }
     }
 
+    /// <inheritdoc/>
     public async Task<AirQualityDto> GetAirQualityAsync(string city, CancellationToken cancellationToken = default)
     {
         _logger.LogInformation("Fetching air quality for city: {City}", city);
