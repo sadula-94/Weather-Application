@@ -1,0 +1,316 @@
+# =============================================================================
+# .gitignore for ASP.NET Core + React Application
+# =============================================================================
+
+
+# =============================================================================
+# .NET / ASP.NET Core
+# =============================================================================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+out/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# .NET publish output
+[Pp]ublish/
+[Pp]ublish[Oo]utput/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# .NET Core SDK
+.dotnet/
+global.json.lock
+
+# Entity Framework Core migrations (keep migration files, ignore snapshots? Keep both by default)
+# Uncomment to ignore EF Core snapshots if auto-generated:
+# **/Migrations/*Snapshot.cs
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# MSBuild binary log
+*.binlog
+
+# dotnet tool manifests (optional — keep if you want to commit tool versions)
+# .config/dotnet-tools.json
+
+# Coverage reports
+coverage/
+coverage.xml
+*.coverage
+*.coveragexml
+lcov.info
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.xml.bak
+
+# Benchmark results
+BenchmarkDotNet.Artifacts/
+
+
+# =============================================================================
+# Visual Studio
+# =============================================================================
+
+# VS solution user options
+*.sln.vs/
+.vs/
+
+# VS crash dumps
+*.dmp
+
+# VS temp files
+*.tmp
+*.temp
+*.cache
+~$*
+
+# Visual Studio Code Metrics
+*.psess
+*.vsp
+*.vspx
+
+# Resharper
+_ReSharper*/
+*.resharper
+*.DotSettings.user
+
+
+# =============================================================================
+# Visual Studio Code
+# =============================================================================
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+
+# =============================================================================
+# Node.js
+# =============================================================================
+
+# Dependency directories
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build/compile output
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+
+# npm
+npm-debug.log*
+.npm/
+
+# Yarn
+yarn-debug.log*
+yarn-error.log*
+.yarn/
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# pnpm
+pnpm-debug.log*
+.pnpm-store/
+pnpm-lock.yaml.bak
+
+# Lock files (keep one; comment out the ones you don't use)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Optional npm cache
+.npm
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Node.js REPL history
+.node_repl_history
+
+# Optional REPL history
+.node-repl-history
+
+
+# =============================================================================
+# React / Frontend
+# =============================================================================
+
+# Create React App / Vite build output
+/client/build/
+/client/dist/
+/frontend/build/
+/frontend/dist/
+
+# Storybook
+storybook-static/
+.storybook/
+
+# Playwright / Cypress test artifacts
+/playwright-report/
+/test-results/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Bundle analyzer
+bundle-stats.html
+stats.json
+
+
+# =============================================================================
+# Environment & Secrets
+# =============================================================================
+
+# Local environment files — NEVER commit secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.staging
+.env.production
+secrets.json
+appsettings.Local.json
+appsettings.Production.json
+appsettings.Staging.json
+
+# Keep template/example env files
+!.env.example
+!.env.template
+
+
+# =============================================================================
+# Logs
+# =============================================================================
+
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+
+# =============================================================================
+# Docker
+# =============================================================================
+
+# Ignore local docker override files (keep docker-compose.yml)
+docker-compose.override.yml
+docker-compose.local.yml
+.docker/
+
+
+# =============================================================================
+# OS-Specific Files
+# =============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+
+# =============================================================================
+# SSL / TLS Certificates (local dev)
+# =============================================================================
+
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+# Keep example/self-signed certs if intentionally committed:
+!certs/example.*
+
+
+# =============================================================================
+# Miscellaneous
+# =============================================================================
+
+# JetBrains Rider
+*.sln.dotSettings
+
+# Terraform (if used for infra-as-code)
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# SonarQube
+.sonarqube/
+.sonar/
+
+# Azure Functions / App Service deploy artifacts
+.azure/
+local.settings.json
