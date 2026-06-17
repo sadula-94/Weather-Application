@@ -44,9 +44,10 @@
 
 .city-selector {
   display: flex;
+  flex-direction: row;
   gap: 0.5rem;
-  align-items: flex-end;
-  flex-wrap: wrap;
+  align-items: center;
+  flex-wrap: nowrap;
   margin-bottom: 1.5rem;
 }
 
@@ -59,6 +60,7 @@
 .city-selector button {
   margin-bottom: 0;
   white-space: nowrap;
+  border-radius: 50rem;
 }
 
 .page-section {
